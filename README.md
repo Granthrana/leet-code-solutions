@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Granthrana/leet-code-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Granthrana/leet-code-solutions/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/Granthrana/leet-code-solutions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Granthrana/leet-code-solutions/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Granthrana/leet-code-solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Granthrana/leet-code-solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Granthrana/leet-code-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -569,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Granthrana/leet-code-solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Granthrana/leet-code-solutions/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
